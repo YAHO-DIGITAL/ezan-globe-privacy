@@ -1,0 +1,49 @@
+/* Ezan Globe gizlilik politikası. Harici kaynak yok. */
+:root{--plum:#35063E;--gold:#FFC83D;--ivory:#FFF4DC;--ink:#2a1a2f;--muted:#6a5a70;--line:#e6d9c0;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ivory);color:var(--ink);font:1rem/1.75 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+[lang=ur] body,html[lang=ur]{line-height:2}
+a{color:var(--plum);text-underline-offset:.2em;overflow-wrap:anywhere}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:20px}
+header{background:linear-gradient(160deg,#4d0f59,var(--plum) 55%,#22032a);color:var(--ivory);padding-block:20px 0;border-bottom:4px solid var(--gold)}
+.bar{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:12px;color:var(--gold);font-weight:700;font-size:1.25rem;text-decoration:none}
+.brand img{border-radius:12px;display:block}
+.langs{max-width:100%}
+.langs summary{cursor:pointer;border:1px solid rgb(255 200 61/.6);border-radius:999px;padding:9px 18px;min-height:44px}
+.langs nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;max-width:620px}
+.langs nav a{color:var(--ivory);text-decoration:none;border:1px solid rgb(255 244 220/.35);border-radius:999px;padding:8px 14px;min-height:44px;display:inline-flex;align-items:center}
+.langs nav a:hover{border-color:var(--gold)}
+.langs nav a[aria-current]{background:var(--gold);color:var(--plum);border-color:var(--gold);font-weight:700}
+h1{font-size:clamp(1.9rem,5.5vw,3.1rem);line-height:1.2;margin:40px 0 6px}
+.slogan{color:var(--gold);margin:0;font-size:1.1rem}
+[dir=rtl] .slogan{text-align:right}
+.tabs{display:flex;gap:6px;margin-top:32px}
+.tabs a{flex:0 1 240px;display:flex;flex-wrap:wrap;gap:0 .35em;align-items:center;justify-content:center;text-align:center;color:var(--ivory);background:rgb(255 244 220/.1);text-decoration:none;font-weight:600;padding:13px 16px;border-radius:14px 14px 0 0;min-height:48px}
+.tabs a:hover{background:rgb(255 244 220/.2)}
+.tabs a[aria-current]{background:var(--gold);color:var(--plum)}
+main{display:grid;gap:24px;padding-block:28px 48px}
+article{background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(20px,4vw,44px);min-width:0}
+.toc ol{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.toc a{display:block;text-decoration:none;padding:8px 12px;border-radius:10px;line-height:1.45;font-size:.95rem}
+.toc a:hover{background:#fbe6b0}
+.meta{margin:0 0 8px;padding:18px 20px;background:var(--ivory);border-radius:14px;overflow-wrap:anywhere}
+.meta dt{font-weight:700;color:var(--plum)}
+.meta dd{margin:0 0 10px}
+.meta dd:last-child{margin-bottom:0}
+h2{font-size:1.3rem;line-height:1.4;color:var(--plum);margin:34px 0 8px}
+section{scroll-margin-top:16px}
+article p{margin:0 0 14px}
+article ul{padding-inline-start:1.3em;margin:0 0 14px}
+article li{margin:6px 0}
+code{font:.85em/1.6 ui-monospace,Consolas,monospace;overflow-wrap:anywhere;direction:ltr;unicode-bidi:isolate}
+.language-list a{display:inline-block;margin-inline-end:12px}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding-block:20px;text-align:center}
+footer p{margin:0 0 8px}
+@media(max-width:899px){.toc{display:none}}
+@media(min-width:900px){main{grid-template-columns:260px minmax(0,1fr)}.toc{position:sticky;top:20px;align-self:start}}
+@media(max-width:480px){.wrap{padding-inline:14px}h1{margin-top:28px}.tabs a{flex:1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{header{background:none;color:#000;border:0}.langs,.tabs,.toc{display:none}article{border:0;padding:0}body{background:#fff}.brand,.slogan{color:#000}}
